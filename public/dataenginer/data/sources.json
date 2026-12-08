@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generatedAt": "2026-12-07T15:01:54.991696+00:00",
-  "runStartedAt": "2026-12-07T15:00:19.790292+00:00",
+  "generatedAt": "2026-12-08T04:56:21.358941+00:00",
+  "runStartedAt": "2026-12-08T04:55:46.554311+00:00",
   "refreshEveryHours": 2,
-  "recordsFetched": 57,
-  "jobCount": 255
+  "recordsFetched": 214,
+  "jobCount": 277
  },
  "sources": {
   "Greenhouse": {
@@ -50,10 +50,10 @@
   },
   "Adzuna": {
    "type": "aggregator",
-   "ok": 0,
-   "jobs": 0,
+   "ok": 1,
+   "jobs": 157,
    "robotsBlocked": false,
-   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/us/search/3?app_id=459345f3&app_key=7a18d7c25ab009e256cec346f26bfa22&what_phrase=etl+developer&max_days_old=3&sort_by=date&results_per_page=50&content-type=application%2Fjson"
+   "error": ""
   }
  }
 }
