@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generatedAt": "2026-12-09T03:38:57.683812+00:00",
-  "runStartedAt": "2026-12-09T03:38:21.943196+00:00",
+  "generatedAt": "2026-12-09T17:48:40.429632+00:00",
+  "runStartedAt": "2026-12-09T17:48:02.691401+00:00",
   "refreshEveryHours": 2,
   "recordsFetched": 163,
-  "jobCount": 214
+  "jobCount": 271
  },
  "sources": {
   "Greenhouse": {
@@ -14,7 +14,7 @@
    "failed": [
     "hubspot"
    ],
-   "jobs": 52,
+   "jobs": 50,
    "robotsBlocked": false,
    "error": ""
   },
@@ -26,7 +26,7 @@
     "kraken",
     "mistral"
    ],
-   "jobs": 6,
+   "jobs": 5,
    "robotsBlocked": false,
    "error": ""
   },
@@ -51,7 +51,7 @@
   "Adzuna": {
    "type": "aggregator",
    "ok": 1,
-   "jobs": 105,
+   "jobs": 108,
    "robotsBlocked": false,
    "error": ""
   }
