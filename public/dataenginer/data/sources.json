@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generatedAt": "2026-12-15T04:56:14.935884+00:00",
-  "runStartedAt": "2026-12-15T04:55:34.957519+00:00",
+  "generatedAt": "2026-12-16T02:11:58.252695+00:00",
+  "runStartedAt": "2026-12-16T02:11:14.153397+00:00",
   "refreshEveryHours": 2,
-  "recordsFetched": 222,
-  "jobCount": 249
+  "recordsFetched": 209,
+  "jobCount": 203
  },
  "sources": {
   "Greenhouse": {
@@ -14,7 +14,7 @@
    "failed": [
     "hubspot"
    ],
-   "jobs": 52,
+   "jobs": 53,
    "robotsBlocked": false,
    "error": ""
   },
@@ -51,7 +51,7 @@
   "Adzuna": {
    "type": "aggregator",
    "ok": 1,
-   "jobs": 165,
+   "jobs": 151,
    "robotsBlocked": false,
    "error": ""
   }
