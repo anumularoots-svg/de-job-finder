@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generatedAt": "2026-12-19T04:55:47.665772+00:00",
-  "runStartedAt": "2026-12-19T04:54:51.474497+00:00",
+  "generatedAt": "2026-12-19T11:52:05.289642+00:00",
+  "runStartedAt": "2026-12-19T11:51:11.998036+00:00",
   "refreshEveryHours": 2,
-  "recordsFetched": 150,
-  "jobCount": 398
+  "recordsFetched": 153,
+  "jobCount": 387
  },
  "sources": {
   "Greenhouse": {
@@ -51,7 +51,7 @@
   "Adzuna": {
    "type": "aggregator",
    "ok": 1,
-   "jobs": 91,
+   "jobs": 94,
    "robotsBlocked": false,
    "error": ""
   }
