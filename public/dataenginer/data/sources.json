@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generatedAt": "2026-12-22T06:32:01.281746+00:00",
-  "runStartedAt": "2026-12-22T06:31:27.615881+00:00",
+  "generatedAt": "2026-12-22T15:46:30.760801+00:00",
+  "runStartedAt": "2026-12-22T15:45:46.036120+00:00",
   "refreshEveryHours": 2,
-  "recordsFetched": 140,
-  "jobCount": 282
+  "recordsFetched": 61,
+  "jobCount": 236
  },
  "sources": {
   "Greenhouse": {
@@ -14,7 +14,7 @@
    "failed": [
     "hubspot"
    ],
-   "jobs": 54,
+   "jobs": 55,
    "robotsBlocked": false,
    "error": ""
   },
@@ -50,10 +50,10 @@
   },
   "Adzuna": {
    "type": "aggregator",
-   "ok": 1,
-   "jobs": 80,
+   "ok": 0,
+   "jobs": 0,
    "robotsBlocked": false,
-   "error": ""
+   "error": "HTTPError: 502 Server Error: Bad Gateway for url: https://api.adzuna.com/v1/api/jobs/us/search/4?app_id=459345f3&app_key=7a18d7c25ab009e256cec346f26bfa22&what_phrase=data+engineer&max_days_old=3&sort_by=date&results_per_page=50&content-type=application%2Fjson"
   }
  }
 }
