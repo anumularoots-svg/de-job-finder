@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generatedAt": "2026-12-26T18:45:44.426467+00:00",
-  "runStartedAt": "2026-12-26T18:45:07.846021+00:00",
+  "generatedAt": "2026-12-26T23:32:45.038649+00:00",
+  "runStartedAt": "2026-12-26T23:32:01.825231+00:00",
   "refreshEveryHours": 2,
   "recordsFetched": 140,
-  "jobCount": 214
+  "jobCount": 197
  },
  "sources": {
   "Greenhouse": {
