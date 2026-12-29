@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generatedAt": "2026-12-29T09:24:05.997088+00:00",
-  "runStartedAt": "2026-12-29T09:23:27.223800+00:00",
+  "generatedAt": "2026-12-29T17:53:03.513480+00:00",
+  "runStartedAt": "2026-12-29T17:51:45.262277+00:00",
   "refreshEveryHours": 2,
-  "recordsFetched": 149,
-  "jobCount": 140
+  "recordsFetched": 144,
+  "jobCount": 165
  },
  "sources": {
   "Greenhouse": {
@@ -14,16 +14,17 @@
    "failed": [
     "hubspot"
    ],
-   "jobs": 48,
+   "jobs": 49,
    "robotsBlocked": false,
    "error": ""
   },
   "Lever": {
    "type": "ats",
    "companies": 10,
-   "ok": 8,
+   "ok": 7,
    "failed": [
     "kraken",
+    "whoop",
     "mistral"
    ],
    "jobs": 6,
@@ -51,7 +52,7 @@
   "Adzuna": {
    "type": "aggregator",
    "ok": 1,
-   "jobs": 95,
+   "jobs": 89,
    "robotsBlocked": false,
    "error": ""
   }
