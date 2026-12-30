@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generatedAt": "2026-12-30T14:02:11.318359+00:00",
-  "runStartedAt": "2026-12-30T14:01:12.112754+00:00",
+  "generatedAt": "2026-12-30T20:39:41.856940+00:00",
+  "runStartedAt": "2026-12-30T20:39:03.709699+00:00",
   "refreshEveryHours": 2,
-  "recordsFetched": 55,
-  "jobCount": 168
+  "recordsFetched": 104,
+  "jobCount": 184
  },
  "sources": {
   "Greenhouse": {
@@ -14,7 +14,7 @@
    "failed": [
     "hubspot"
    ],
-   "jobs": 49,
+   "jobs": 47,
    "robotsBlocked": false,
    "error": ""
   },
@@ -50,10 +50,10 @@
   },
   "Adzuna": {
    "type": "aggregator",
-   "ok": 0,
-   "jobs": 0,
+   "ok": 1,
+   "jobs": 51,
    "robotsBlocked": false,
-   "error": "HTTPError: 503 Server Error: Service Temporarily Unavailable for url: https://api.adzuna.com/v1/api/jobs/us/search/2?app_id=459345f3&app_key=7a18d7c25ab009e256cec346f26bfa22&what_phrase=data+engineer&max_days_old=3&sort_by=date&results_per_page=50&content-type=application%2Fjson"
+   "error": ""
   }
  }
 }
