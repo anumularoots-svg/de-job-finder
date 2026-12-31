@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generatedAt": "2026-12-31T12:08:47.742551+00:00",
-  "runStartedAt": "2026-12-31T12:07:37.741500+00:00",
+  "generatedAt": "2026-12-31T20:52:05.140937+00:00",
+  "runStartedAt": "2026-12-31T20:51:25.817546+00:00",
   "refreshEveryHours": 2,
-  "recordsFetched": 114,
-  "jobCount": 182
+  "recordsFetched": 119,
+  "jobCount": 200
  },
  "sources": {
   "Greenhouse": {
@@ -21,13 +21,12 @@
   "Lever": {
    "type": "ats",
    "companies": 10,
-   "ok": 7,
+   "ok": 8,
    "failed": [
-    "palantir",
     "kraken",
     "mistral"
    ],
-   "jobs": 5,
+   "jobs": 6,
    "robotsBlocked": false,
    "error": ""
   },
@@ -52,7 +51,7 @@
   "Adzuna": {
    "type": "aggregator",
    "ok": 1,
-   "jobs": 62,
+   "jobs": 66,
    "robotsBlocked": false,
    "error": ""
   }
